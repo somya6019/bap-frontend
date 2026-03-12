@@ -1,0 +1,976 @@
+.form-label {
+  font-size: 1rem;
+  font-weight: 400;
+}
+.form-control-sm {
+    font-size: 1rem;
+    padding: 6px 10px;
+    font-weight: 400;
+}
+
+.form-select-sm {
+  font-size: 1rem;     /* bigger text */
+  padding: 6px 10px;      /* taller dropdown */
+  font-weight: 400;       /* NOT bold */
+}
+
+
+.form-control-sm {
+  font-size: 1rem;     /* bigger text */
+  padding: 6px 10px;      /* taller dropdown */
+  font-weight: 400;       /* NOT bold */
+}
+.react-datepicker-wrapper {
+  width: 100%;
+}
+/* .accordion-button {
+  padding: 5px;
+} */
+
+
+
+.btn-blue {
+  background-color: #0b4fb3 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+
+.section-label {
+  font-size: 1rem;   /* increase size */
+  font-weight: 400;    /* normal (not bold) */
+  margin-top: 8px;
+}
+
+/* ===== SECTION HEADER (GLOBAL) ===== */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Title */
+.section-header h5 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+
+/* Subtitle */
+.section-header small {
+  font-size: 1rem;
+  color: #6c757d; /* bootstrap muted */
+}
+
+
+.form-check-label {
+  font-size: 1rem;     /* bigger text */
+  padding: 6px 10px;      /* taller dropdown */
+  font-weight: 400;       /* NOT bold */
+}
+.readonly-field {
+  background-color: #c5c5c5b8;
+  opacity: 1;
+}
+.form-group {
+  margin-bottom: 9px;
+}
+.btn-sm {
+  font-size: 1rem;
+}
+.content-card p {
+  font-size: 0.8rem;
+}
+
+.content-card {
+  background: #ffffff;              /* ✅ REQUIRED */
+  padding: 16px;                    /* ✅ REQUIRED */
+  margin-bottom: 16px;
+  border-bottom: 3px solid #1aa3b0; /* green line */
+  border-radius: 6px;
+}
+
+
+.diagram-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+
+
+
+/* ONLY for hospital diagrams */
+.diagram-card {
+ 
+  display: flex;
+  flex-direction: column;
+}
+
+.diagram-card .diagram-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+/*-------------------------------------------------------------------------------*/
+.form-select-sm.loading,
+.form-control-sm.loading {
+  border-color: hsl(352, 100%, 50%); /* Change to your preferred color */
+  box-shadow: 0 0 5px #007bff; /* Optional: add a glow */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+
+/* Example 2: Pulsating border color (more "blinky") */
+@keyframes pulse-border {
+  0% {
+    border-color: #ccc; /* Default color */
+    box-shadow: 0 0 0 0 rgba(255, 0, 81, 0.5);
+  }
+  50% {
+    border-color: #ff0044; /* Highlight color */
+    box-shadow: 0 0 0 8px rgba(0, 123, 255, 0);
+  }
+  100% {
+    border-color: #ccc; /* Default color */
+    box-shadow: 0 0 0 0 rgba(0, 123, 255, 0);
+  }
+}
+
+.form-select-sm.loading {
+  animation: pulse-border 2s infinite ease-in-out;
+  outline: none;
+}
+
+
+
+.bg-info-subtle {
+  background-color: #1aa3b0!important; /* dark blue */
+  color: #ffffff; /* text white for contrast */
+}
+
+
+/* ========== ACCORDION HEADER (MATCH PREVIOUS LICENSE STYLE) ========== */
+/* ================= ACCORDION – CLEAN VERSION ================= */
+/* BASE accordion button */
+.accordion-button {
+    padding: 12px 60px 12px 16px;
+    border-radius: 6px;
+    border: 1px solid #e5e5e5;
+    box-shadow: none;
+    position: relative;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 1rem;
+    font-weight: 400
+    
+}
+
+/* 🔵 CLOSED STATE → BLUE */
+.accordion-button.collapsed {
+    background-color: #ffffff;
+    color: #000;
+}
+
+/* ⚪ OPEN STATE → WHITE */
+.accordion-button:not(.collapsed) {
+    
+    background-color: #1aa3b0; /* blue */
+    color: #ffffff;
+}
+
+
+
+
+.accordion-button::after {
+    position: absolute;
+    z-index: 999;
+    right: 18px;
+    content: "";
+    color : #ffffff;
+}
+
+/* RIGHT GREEN SQUARE + ARROW */
+.accordion-button::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 48px;
+    height: 100%;
+    background-color: #1aa3b0; /* green square */
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when OPEN */
+.accordion-button:not(.collapsed)::before {
+    transform: rotate(180deg);
+}
+
+/* Remove focus glow */
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+
+
+.loginBlock .txtCls {
+    color: var(--theme-blue);
+}
+.accordion-button:not(.collapsed)::after {
+    position: absolute;
+    z-index: 999;
+    right: 18px;
+    color: #ffffff;
+}
+
+
+.kpi-tile {
+  position: relative;
+  width: 100%;
+  min-height: 150px;
+  border-radius: 8px;
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  overflow: hidden; /* IMPORTANT */
+ 
+}
+
+
+
+.kpi-icon {
+  font-size: 44px;   /* was smaller */
+  margin-bottom: 8px;
+}
+.kpi-count {
+  font-size: 40px;   /* main highlight */
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 4px;
+}
+.kpi-text {
+  font-size: 16px;   /* clearer text */
+  font-weight: 600;
+  margin-top: 6px;
+  letter-spacing: 0.3px;
+}
+
+.kpi-tile {
+  position: relative; /* 🔑 REQUIRED for ::before */
+  overflow: hidden;   /* hides blur overflow */
+}
+
+.kpi-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../../assets/images/accept.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 120px;
+
+  opacity: 0.25;              /* subtle */
+  filter: blur(2px);          /* ✅ BLUR HERE */
+  transform: scale(1.05);     /* prevents clipped edges */
+
+  z-index: 0;
+}
+
+
+.kpi-rejected::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../../assets/images/rejected.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 120px;
+
+  opacity: 0.25;
+  filter: blur(2px);
+  transform: scale(1.05);
+
+  z-index: 0;
+}
+
+
+.kpi-pending::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../../assets/images/pending.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 120px;
+
+  opacity: 0.25;
+  filter: blur(2px);
+  transform: scale(1.05);
+
+  z-index: 0;
+}
+
+
+/* keep content above background */
+.kpi-tile > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* COLORS – matched to screenshot */
+.bg-orange {
+  background-color:  #0b6fb6  !important;
+}
+
+.bg-cyan {
+  background-color:  #e42c08 !important;
+}
+
+.bg-blue {
+  background-color: #eeb809  !important;
+}
+
+
+
+
+
+
+
+
+.content-card {
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Refer In */
+.content-card-blue {
+  background-color: #e8f3ff;
+  border: 1px solid #cfe2ff;
+}
+
+/* Refer Out */
+.content-card-red {
+  background-color: #fdeaea;
+  border: 1px solid #f5c2c7;
+}
+
+/* .btn-dark-blue {
+  background-color: #0b4fb3 !important;
+  color: #ffffff !important;
+  border: none;
+} */
+
+
+
+.main-content.expanded {
+  flex: 1;
+  margin-left : 320px !important;
+  margin-top: 60px;
+  padding: 10px;
+  transition: margin-left 0.3s ease;
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+  scrollbar-width: none;
+  
+}
+
+.main-content{
+  margin-left: 64px !important;
+}
+
+
+
+.full-box-container {
+  /* background-color: #f3f3f3;      */
+  background-color: #f8f9fa;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+/* Bigger table text */
+.table {
+  font-size: 1rem;
+}
+
+/* Bigger rows / boxes */
+.table th,
+.table td {
+  padding: 10px 10px;
+  vertical-align: middle;
+}
+
+/* Override Bootstrap small table */
+.table-sm th,
+.table-sm td {
+  padding: 10px 10px;
+}
+
+.table th {
+  font-weight: 400; /* normal */
+}
+
+.main-content-view {
+  margin-left: 0px;
+  padding: 16px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+
+.main-content-view.expanded {
+  margin-left: 64px;
+}
+
+
+
+.main-content-view .section-subtitle {
+  font-size: 1rem;
+
+  margin: 5px;
+}
+.diagram-wrapper svg {
+  max-width: 220px;
+  height: auto;
+}
+
+
+
+/* ===============================
+   SMALL PHONES (≤ 480px)
+   =============================== */
+@media (max-width: 480px) {
+    html {
+        font-size: 13px;
+    }
+
+    .table {
+    font-size: 0.5rem;
+    }
+    .table-sm th,
+    .table-sm td {
+      padding: 5px 0px;
+    }
+
+    /* Bigger rows / boxes */
+  .table th,
+  .table td {
+    padding: 5px 0px;
+    vertical-align: middle;
+  }
+
+  
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+        .col-md-2 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1.3rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+    font-size: 1rem !important;
+    }
+
+    .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+  .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+}
+
+
+/* ===============================
+   PHONES (481px – 767px)
+   =============================== */
+@media (min-width: 481px) and (max-width: 767px) {
+    html {
+        font-size: 14px;
+    }
+    .fs-3 {
+        font-size: 1rem !important;
+
+    }
+    .table {
+    font-size: 0.7rem;
+    }
+
+    .table-sm th,
+    .table-sm td {
+      padding: 5px 0px;
+    }
+
+    .col-md-6 {
+        flex: 0 0 auto;
+         width: 100%; 
+    }
+    .col-md-4 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+ 
+
+    .col-md-3 {
+        flex: 0 0 auto;
+        width: 50%;
+    }
+   /* .col-md-2 {
+        flex: 0 0 auto;
+        width: 50%;
+    } */
+
+
+    /* Bigger rows / boxes */
+    .table th,
+    .table td {
+      padding: 5px 0px;
+      vertical-align: middle;
+    }
+
+    
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+        .col-md-2 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1.3rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+    font-size: 1rem !important;
+}
+
+    .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+  .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+}
+
+/* ===============================
+   TABLETS (768px – 991px)
+   =============================== */
+@media (min-width: 768px) {
+    html {
+        font-size: 15px;
+    }
+
+      .table {
+      font-size: 0.7rem;
+    }
+    .table-sm th,
+    .table-sm td {
+      padding: 5px 0px;
+    }
+
+
+    
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+    .col-md-2 {
+        flex: 0 0 auto;
+        width: 19%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+    font-size: 1rem !important;
+    }
+    /* Bigger rows / boxes */
+
+        .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+  .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+    .col-md-4 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+
+}
+
+/* ===============================
+   LAPTOPS / DESKTOPS (992px – 1199px)
+   =============================== */
+@media (min-width: 992px) {
+    html {
+        font-size: 16px;
+    }
+
+    .table {
+    font-size: 1rem;
+    }
+      .table-sm th,
+      .table-sm td {
+        padding: 5px 0px;
+      }
+
+  
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+    .col-md-2 {
+        flex: 0 0 auto;
+        width: 19%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1.6rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+    font-size: 1rem !important;
+    }
+    .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1.5rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+    .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+    .col-md-4 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    
+
+    
+}
+
+/* ===============================
+   LARGE SCREENS (1200px – 1919px)
+   =============================== */
+@media (min-width: 1200px) {
+    html {
+        font-size: 17px;
+    }
+        .fs-3 {
+        font-size: 1.2rem !important;
+    }
+    .section-subtitle {
+         font-size: 1rem !important; 
+    }
+    .table {
+    font-size: 1rem;
+    }
+
+     .col-md-4 {
+        flex: 0 0 auto;
+        width: 33.33333333%;
+    }
+
+
+    
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+    .col-md-2 {
+        flex: 0 0 auto;
+        width: 19%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 20px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+    font-size: 1rem !important;
+    }
+
+    .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+  .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+    /* .section-label {
+    font-size: 1rem;
+  }
+  .form-label {
+    font-size: 1.4rem;
+} */
+}
+
+/* ===============================
+   VERY LARGE / 4K SCREENS (≥ 1920px)
+   =============================== */
+@media (min-width: 1920px) {
+    html {
+        font-size: 18px;
+    }
+    .fs-3 {
+        font-size: 1rem !important;
+
+    }
+
+    .table {
+    font-size: 1rem;
+    }
+
+    .form-label {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+
+    .col-md-4 {
+        flex: 0 0 auto;
+        width: 33.33333333%;
+    }
+
+
+
+ 
+
+    .col-md-2 {
+      flex: 0 0 auto;
+      width: 19%;
+    }
+    .section-header h5 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-bottom: 2px;
+    }
+    .section-header small {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+    .kpi-text {
+        font-size: 25px;
+        font-weight: 600;
+        margin-top: 6px;
+        letter-spacing: 0.3px;
+    }
+    .diagram-title {
+        font-size: 1rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+    .fs-6 {
+        font-size: 1rem !important;
+    }
+
+    .section-label {
+      font-size: 1rem;   /* increase size */
+      font-weight: 400;    /* normal (not bold) */
+      margin-top: 8px;
+    }
+    .form-check-label {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+  .form-select-sm {
+      font-size: 1rem;
+      padding: 6px 10px;
+      font-weight: 400;
+    }
+
+
+
+
+}
+
+
+
+
+@media (min-width: 992px) {
+  .main-content.expanded  {
+    margin-left: 320px !important ;
+  }
+}
+
+@media (max-width: 991px) {
+  .main-content.expanded {
+    margin-left: 60px !important;
+  }
+
+
+
+
+}
+
+
+
+

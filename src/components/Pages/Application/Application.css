@@ -1,0 +1,116 @@
+:root {
+  --primary-yellow: #ffe600;
+  --black: #000000;
+  --grey:#222d32;
+  --white: #ffffff;
+  --light-bg: #f9f9f9;
+}
+
+.bg-info {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+}
+
+.accordion {
+  --bs-accordion-bg: #ffffff;
+  --bs-accordion-border-color: #e5e5e5;
+  --bs-accordion-btn-bg: #ffffff;
+  --bs-accordion-btn-color: #222222;
+  --bs-accordion-active-bg: #f8f9fa;
+  --bs-accordion-active-color: #000000;
+  --bs-accordion-btn-focus-box-shadow: none;
+}
+
+/* Button styling */
+.accordion-button {
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+/* Add subtle separation */
+.accordion-item {
+  margin-bottom: 0.5px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Default Accordion Button */
+/* .accordion-button {
+  background-color: var(--black);
+  color: var(--white);
+  font-weight: 500;
+  transition: all 0.3s ease;
+} */
+
+/* OPEN STATE */
+.accordion-button:not(.collapsed) {
+  background-color: var(--grey) !important;
+  color: var(--primary-yellow) !important;
+  border-left: 4px solid var(--primary-yellow);
+  box-shadow: none !important;
+}
+
+/* Remove Bootstrap blue focus */
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+
+/* Arrow color change */
+.accordion-button::after {
+  filter: invert(1);
+}
+
+.accordion-button:not(.collapsed)::after {
+  filter: invert(83%) sepia(99%) saturate(300%) hue-rotate(2deg);
+}
+
+/* Optional: body styling */
+.accordion-body {
+  background-color: var(--white);
+}
+
+
+.submit-btn {
+  background-color: var(--grey);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-yellow);
+  color: var(--black);
+}
+
+.form-check-input {
+  margin-right: 8px;
+}
+
+.form-check-label {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-left: 8px;
+}
+
+.form-check {
+  background: #f8f9fa;
+  padding: 8px 10px;
+  padding-left: 1.5em;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.form-check:hover {
+  background: #f1f1f1;
+}
+
+.upload-section {
+  background-color: var(--light-bg);
+  padding: 15px;
+  border-radius: 6px;
+  border-color: var(--grey);
+  border: 1px solid var(--grey);
+}

@@ -1,0 +1,186 @@
+.admin-panel {
+  display: flex;
+  height: 100vh;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+/* main containt css */
+.main-content {
+  flex: 1;
+  margin-left: 280px;
+  margin-top: 36px;
+  padding: 10px;
+  transition: margin-left 0.3s ease;
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+}
+
+.main-content.expanded {
+  margin-left: 0;
+}
+
+.content-header {
+  margin-bottom: 10px;
+}
+
+.content-title {
+  font-size: 13.6px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.content-subtitle {
+  font-size: 13px;
+  color: #666;
+}
+
+.content-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 13.6px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #1976d2;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.activity-content {
+  flex: 1;
+}
+
+.activity-text {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+.activity-time {
+  font-size: 12px;
+  color: #999;
+  margin: 5px 0 0 0;
+}
+
+.content-info {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+  .content-title {
+    font-size: 24px;
+  }
+}
+
+/* for Forms */
+.divider {
+  border-bottom: 1px solid #ccc;
+  margin: 5px 0;
+}
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #333;
+}
+.table {
+  font-size: 0.8rem;
+}
+.table th {
+  font-weight: 500;
+}
+.text-end {
+  text-align: right;
+}
+.table-footer-container {
+  font-size: 0.8rem;
+}
+.pagination-wrapper .page-link {
+  text-align: end;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+/* Add to MainLayout.css */
+.sidebar.collapsed {
+  width: 60px; /* narrow when collapsed */
+}
+
+.sidebar.collapsed .sidebar-text {
+  display: none;
+}
+
+.main-content.expanded {
+  margin-left: 60px; /* adjust for narrow sidebar */
+}
+/* Sidebar.css */
+
+/* Collapsed state - narrow width */
+.sidebar.collapsed {
+  width: 60px; /* or whatever narrow width you want */
+  transition: width 0.3s ease;
+}
+
+/* Hide text in collapsed state, keep icons */
+.sidebar.collapsed .sidebar-text {
+  display: none !important;
+}
+
+/* Icons stay visible and centered */
+.sidebar.collapsed .sidebar-icon {
+  margin: 0;
+  padding: 0;
+}
+
+/* Normal expanded state */
+.sidebar {
+  width: 280px; /* your normal width */
+  transition: width 0.3s ease;
+}
+/* Remove underlines from all sidebar links */
+.sidebar-link {
+  text-decoration: none !important; /* removes underline */
+  color: inherit; /* keeps parent color */
+}
+
+/* Hover effect instead of underline */
+.sidebar-link:hover {
+  text-decoration: none;
+  background-color: rgba(0,0,0,0.1); /* subtle hover */
+}

@@ -1,0 +1,42 @@
+:root {
+  --primary-yellow: #ffe600;
+  --black: #000000;
+   --grey:#222d32;
+}
+
+/* Container */
+.file-button-group {
+  background-color: var(--grey);
+  padding: 6px;
+  border-radius: 6px;
+}
+
+/* Common Button Style */
+.custom-btn {
+  background-color: var(--grey);
+  color: var(--primary-yellow);
+  border: 1px solid var(--primary-yellow);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.custom-btn:hover {
+  background-color: var(--primary-yellow);
+  color: var(--grey);
+}
+
+/* + Button */
+.add-btn {
+  min-width: 40px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+
+.section-label {
+  font-style: italic;     /* makes text cursive/italic */
+  font-size: 0.85rem;     /* smaller font size */
+  opacity: 0.9;           /* optional: softer look */
+}
